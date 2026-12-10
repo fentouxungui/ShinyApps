@@ -6,7 +6,7 @@ ShinyApps Store is a desktop app store for Shiny apps. This page lists every app
 
 - **Apps:** 130
 - **Shell minimum version:** `0.1.0`
-- **Catalog last updated:** 2026-12-09 19:17:26 UTC
+- **Catalog last updated:** 2026-12-10 05:22:31 UTC
 
 > Machine-readable manifest: [`catalog.json`](catalog.json) · Icons are served from [`icons/`](icons).
 
@@ -25,7 +25,7 @@ Don't have ShinyApps Store yet? Download it from the [latest release](https://gi
 
 | Icon | App | Status | Version | Download | Links |
 |:---:|---|:---:|---:|---|---|
-| <img src="https://fentouxungui.github.io/ShinyApps/icons/seurat-explorer.png?v=a46e55ac979b" width="32" alt="SeuratExplorer"> | **SeuratExplorer**<br>Explore scRNA-seq data processed in Seurat | ✅ Available | `0.1.12` | [Windows x64](https://github.com/fentouxungui/SeuratExplorer/releases/download/v0.1.12/seurat-explorer-0.1.12-win-x64-r4.6.zip) · [macOS arm64](https://github.com/fentouxungui/SeuratExplorer/releases/download/v0.1.12/seurat-explorer-0.1.12-mac-arm64-r4.6.zip) | [Home](https://github.com/fentouxungui/SeuratExplorer) · [Docs](https://github.com/fentouxungui/SeuratExplorer/wiki) · [Release](https://github.com/fentouxungui/SeuratExplorer/releases/tag/v0.1.12) |
+| <img src="https://fentouxungui.github.io/ShinyApps/icons/seurat-explorer.png?v=a46e55ac979b" width="32" alt="SeuratExplorer"> | **SeuratExplorer**<br>Explore scRNA-seq data processed in Seurat | ✅ Available | `0.1.13` | [Windows x64](https://github.com/fentouxungui/SeuratExplorer/releases/download/v0.1.13/seurat-explorer-0.1.13-win-x64-r4.6.zip) · [macOS arm64](https://github.com/fentouxungui/SeuratExplorer/releases/download/v0.1.13/seurat-explorer-0.1.13-mac-arm64-r4.6.zip) | [Home](https://github.com/fentouxungui/SeuratExplorer) · [Docs](https://github.com/fentouxungui/SeuratExplorer/wiki) · [Release](https://github.com/fentouxungui/SeuratExplorer/releases/tag/v0.1.13) |
 | <img src="https://fentouxungui.github.io/ShinyApps/icons/scconvert.png?v=41fd0dc3eacd" width="32" alt="scConvertShiny"> | **scConvertShiny**<br>Convert single-cell formats (h5ad / h5Seurat / Loom / MuData / Seurat / SingleCellExperiment / Zarr etc.) | ✅ Available | `0.3.0` | [Windows x64](https://github.com/fentouxungui/scConvertShiny/releases/download/v0.3.0/scconvert-0.3.0-win-x64-r4.6.zip) · [macOS arm64](https://github.com/fentouxungui/scConvertShiny/releases/download/v0.3.0/scconvert-0.3.0-mac-arm64-r4.6.zip) | [Home](https://github.com/fentouxungui/scConvertShiny) · [Docs](https://github.com/fentouxungui/scConvertShiny#readme) · [Release](https://github.com/fentouxungui/scConvertShiny/releases/tag/v0.3.0) |
 | <img src="https://fentouxungui.github.io/ShinyApps/icons/isee.png?v=bb98a07f83d4" width="32" alt="iSEE"> | **iSEE**<br>Interactive SummarizedExperiment Explorer | ✅ Available | `0.1.1` | [Windows x64](https://github.com/fentouxungui/iSEE/releases/download/v0.1.1/isee-0.1.1-win-x64.zip) · [macOS arm64](https://github.com/fentouxungui/iSEE/releases/download/v0.1.1/isee-0.1.1-mac-arm64.zip) | [Home](https://github.com/fentouxungui/iSEE) · [Docs](https://isee.github.io/iSEE/) · [Release](https://github.com/fentouxungui/iSEE/releases/tag/v0.1.1) |
 | <img src="https://fentouxungui.github.io/ShinyApps/icons/xenashiny.png?v=76a2f47d4a7f" width="32" alt="UCSCXenaShiny"> | **UCSCXenaShiny**<br>Interactive analysis and visualization of UCSC Xena cancer genomics data | ✅ Available | `0.1.0` | [Windows x64](https://github.com/fentouxungui/UCSCXenaShiny/releases/download/v0.1.0/xenashiny-0.1.0-win-x64.zip) · [macOS arm64](https://github.com/fentouxungui/UCSCXenaShiny/releases/download/v0.1.0/xenashiny-0.1.0-mac-arm64.zip) | [Home](https://github.com/fentouxungui/UCSCXenaShiny) · [Docs](https://openbiox.github.io/UCSCXenaShiny/) · [Release](https://github.com/fentouxungui/UCSCXenaShiny/releases/tag/v0.1.0) |
@@ -162,7 +162,7 @@ Windows bundles are x64. macOS bundles are arm64 (Apple Silicon, macOS 14+); Int
 
 ## Apps
 
-### SeuratExplorer `0.1.12`
+### SeuratExplorer `0.1.13`
 
 Explore scRNA-seq data processed in Seurat
 
@@ -174,14 +174,14 @@ Explore scRNA-seq data processed in Seurat
 | Copyright | (c) 2026 Zhang Yongchao |
 | R version | 4.6.1 |
 
-Release: https://github.com/fentouxungui/SeuratExplorer/releases/tag/v0.1.12
+Release: https://github.com/fentouxungui/SeuratExplorer/releases/tag/v0.1.13
 
 <details markdown="1"><summary>Downloads &amp; checksums</summary>
 
 | Platform | File | Size | SHA-256 |
 |---|---|---:|---|
-| `mac-arm64` | [seurat-explorer-0.1.12-mac-arm64-r4.6.zip](https://github.com/fentouxungui/SeuratExplorer/releases/download/v0.1.12/seurat-explorer-0.1.12-mac-arm64-r4.6.zip) | 292.5 MB | `dfd2cf2c2306da01f1107856ddabda78be36c6c36fd46a0866f6168131d07b6a` |
-| `win-x64` | [seurat-explorer-0.1.12-win-x64-r4.6.zip](https://github.com/fentouxungui/SeuratExplorer/releases/download/v0.1.12/seurat-explorer-0.1.12-win-x64-r4.6.zip) | 323.0 MB | `d9d1b835b7994382bb4001afd9418699ad9b91526f836ea6d095450b09e3179a` |
+| `mac-arm64` | [seurat-explorer-0.1.13-mac-arm64-r4.6.zip](https://github.com/fentouxungui/SeuratExplorer/releases/download/v0.1.13/seurat-explorer-0.1.13-mac-arm64-r4.6.zip) | 321.4 MB | `def14a7e8070a96f3dfc9b3bfa7232a9ec250735fd37a4322ca2cb955509fa88` |
+| `win-x64` | [seurat-explorer-0.1.13-win-x64-r4.6.zip](https://github.com/fentouxungui/SeuratExplorer/releases/download/v0.1.13/seurat-explorer-0.1.13-win-x64-r4.6.zip) | 352.3 MB | `53419dfa7ec2cbdad768df18530889c25f5a03f6a6f477598cf9ffddb29fc017` |
 
 </details>
 

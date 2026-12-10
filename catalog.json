@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-27T13:43:15Z",
+  "updated_at": "2026-12-10T05:22:31Z",
   "shell_min_version": "0.1.0",
   "runtimes": [],
   "apps": [
@@ -21,35 +21,35 @@
         "single-cell",
         "visualization"
       ],
-      "version": "0.1.12",
+      "version": "0.1.13",
       "artifacts": {
         "mac-arm64": {
-          "url": "https://github.com/fentouxungui/SeuratExplorer/releases/download/v0.1.12/seurat-explorer-0.1.12-mac-arm64-r4.6.zip",
-          "size": 306727343,
-          "sha256": "dfd2cf2c2306da01f1107856ddabda78be36c6c36fd46a0866f6168131d07b6a",
+          "url": "https://github.com/fentouxungui/SeuratExplorer/releases/download/v0.1.13/seurat-explorer-0.1.13-mac-arm64-r4.6.zip",
+          "size": 337049891,
+          "sha256": "def14a7e8070a96f3dfc9b3bfa7232a9ec250735fd37a4322ca2cb955509fa88",
           "r_abi": "4.6"
         },
         "win-x64": {
-          "url": "https://github.com/fentouxungui/SeuratExplorer/releases/download/v0.1.12/seurat-explorer-0.1.12-win-x64-r4.6.zip",
-          "size": 338675197,
-          "sha256": "d9d1b835b7994382bb4001afd9418699ad9b91526f836ea6d095450b09e3179a",
+          "url": "https://github.com/fentouxungui/SeuratExplorer/releases/download/v0.1.13/seurat-explorer-0.1.13-win-x64-r4.6.zip",
+          "size": 369454732,
+          "sha256": "53419dfa7ec2cbdad768df18530889c25f5a03f6a6f477598cf9ffddb29fc017",
           "r_abi": "4.6"
         }
       },
       "artifacts_by_runtime": {
         "mac-arm64": {
           "r-4.6": {
-            "url": "https://github.com/fentouxungui/SeuratExplorer/releases/download/v0.1.12/seurat-explorer-0.1.12-mac-arm64-r4.6.zip",
-            "size": 306727343,
-            "sha256": "dfd2cf2c2306da01f1107856ddabda78be36c6c36fd46a0866f6168131d07b6a",
+            "url": "https://github.com/fentouxungui/SeuratExplorer/releases/download/v0.1.13/seurat-explorer-0.1.13-mac-arm64-r4.6.zip",
+            "size": 337049891,
+            "sha256": "def14a7e8070a96f3dfc9b3bfa7232a9ec250735fd37a4322ca2cb955509fa88",
             "r_abi": "4.6"
           }
         },
         "win-x64": {
           "r-4.6": {
-            "url": "https://github.com/fentouxungui/SeuratExplorer/releases/download/v0.1.12/seurat-explorer-0.1.12-win-x64-r4.6.zip",
-            "size": 338675197,
-            "sha256": "d9d1b835b7994382bb4001afd9418699ad9b91526f836ea6d095450b09e3179a",
+            "url": "https://github.com/fentouxungui/SeuratExplorer/releases/download/v0.1.13/seurat-explorer-0.1.13-win-x64-r4.6.zip",
+            "size": 369454732,
+            "sha256": "53419dfa7ec2cbdad768df18530889c25f5a03f6a6f477598cf9ffddb29fc017",
             "r_abi": "4.6"
           }
         }
