@@ -6,7 +6,7 @@ ShinyApps Store is a desktop app store for Shiny apps. This page lists every app
 
 - **Apps:** 130
 - **Shell minimum version:** `0.1.0`
-- **Catalog last updated:** 2026-12-17 22:34:29 UTC
+- **Catalog last updated:** 2026-12-18 01:45:16 UTC
 
 > Machine-readable manifest: [`catalog.json`](catalog.json) · Icons are served from [`icons/`](icons).
 
